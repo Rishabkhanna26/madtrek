@@ -1,0 +1,124 @@
+.destinations-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin:8% 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.destinations-title .highlight {
+    color: crimson;
+}
+
+.destinations-title .view-all {
+    font-size: 20px;
+    color: #e82b44;
+    font-weight: 400;
+}
+
+/* CARD & IMAGE */
+.destinations-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    /* padding: 20px; */
+}
+
+/* Card image wrapper */
+.destinations-card {
+    position: relative;
+}
+
+.destinations-img-wrapper {
+    border-radius: 12px;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    margin-bottom: 12px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Image inside card */
+.destinations-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom on hover */
+.destinations-card:hover .destinations-card-img {
+    transform: scale(1.1);
+}
+
+/* Overlay container */
+.destination-overlay {
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    margin: auto;
+    padding: 22px 0px;
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    align-items: center;
+
+}
+
+/* Destination name */
+.destination-title {
+    /* padding: 0 0 32px 6px; */
+    max-width: 60%;
+    font-size: 22px;
+    font-weight: 400;
+    padding: 0px 8px;
+}
+
+/* Trek count badge */
+.count-trek {
+    color: #fff;
+    gap: 8px;
+    /* padding: 7px 0px; */
+    font-size: 14px;
+    
+}
+
+/* Flag icon inside badge */
+.count-flag{
+    background-color: #ff9800;
+    border-radius: 12px 0 0 12px; 
+    width: 30px;
+   padding: 5px 10px;
+}
+.count-num{
+    background-color: #EE8F03;
+   padding: 5px 10px;
+}
+/* Responsive Grid (you already had) */
+
+
+@media (max-width: 1024px) {
+    .destinations-list {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 768px;
+        margin: auto;
+    }
+   
+}
+
+@media (max-width: 768px) {
+    .destinations-list {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .destinations-list {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,27 @@
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 25px 0 60px;
+}
+
+.page-btn {
+    background: #f3f3f3;
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    transition: 0.2s;
+}
+
+.page-btn:hover {
+    background: #e60000;
+    color: white;
+}
+
+.active {
+    background: #e60000;
+    color: white;
+    border-color: #e60000;
+}

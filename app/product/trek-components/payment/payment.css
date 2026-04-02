@@ -1,0 +1,303 @@
+/* ===============================
+   POPUP OVERLAY
+================================= */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 10px;
+}
+
+/* ===============================
+   POPUP CONTAINER
+================================= */
+.popup-container {
+  background: #fff;
+  border-radius: 10px;
+  max-width: 1080px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+
+  /* prevent cutoff on small screens */
+  max-height: 95vh;
+  overflow-y: auto;
+}
+
+/* ===============================
+   CLOSE BUTTON
+================================= */
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #000;
+}
+
+/* ===============================
+   LEFT & RIGHT PANEL
+================================= */
+.left-container,
+.right-container {
+  padding: 25px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Desktop: Split layout */
+@media (min-width: 768px) {
+  .popup-container {
+    flex-direction: row;
+  }
+
+  .left-container {
+    width: 50%;
+    border-right: 1px dashed #dcdcdc;
+    border-bottom: none;
+  }
+
+  .right-container {
+    width: 50%;
+  }
+}
+
+/* Mobile: Stack layout — no cutoff */
+@media (max-width: 767px) {
+  .popup-container {
+    flex-direction: column;
+    max-height: 100vh;
+  }
+
+  .left-container {
+    border-right: none;
+    border-bottom: 1px dashed #dcdcdc;
+  }
+
+  .right-container {
+    border-right: none;
+  }
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================= */
+.guest-date,
+.guest-select {
+  width: 100%;
+  height: 45px;
+  border: 2px solid #dcdcdc;
+  padding: 10px;
+  font-size: 18px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* ===============================
+   PAYMENT OPTIONS
+================================= */
+.payment-options {
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  margin: 20px 0;
+}
+
+.payment-options label {
+  display: block;
+  margin-bottom: 14px;
+  padding-left: 30px;
+  font-size: 18px;
+  position: relative;
+}
+
+.payment-options input[type="radio"] {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  accent-color: #0073aa;
+}
+
+/* ===============================
+   PRICE BREAKDOWN
+================================= */
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.price-item .name {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.price-item .value h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+  .payment-options label {
+    font-size: 16px;
+  }
+
+  .price-item .name {
+    font-size: 16px;
+  }
+
+  .price-item .value h2 {
+    font-size: 18px;
+  }
+}
+
+/* ===============================
+   CONFIRM BUTTON
+================================= */
+.confirm-payment-wrapper {
+  margin-top: 40px;
+  text-align: right;
+}
+
+/* Center button on small screens */
+@media (max-width: 767px) {
+  .confirm-payment-wrapper {
+    text-align: center;
+  }
+}
+
+.confirm-payment {
+  background: #000;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* ===============================
+   PACKAGE DETAILS
+================================= */
+.package_details {
+  margin: 12px 0;
+  border: 1px solid #d2d2d2;
+  border-radius: 5px;
+  padding: 15px;
+}
+
+.package_details .title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.package_details label {
+  font-size: 16px;
+  font-weight: 600;
+  align-items: baseline;
+  display: flex;
+  gap: 10px;
+}
+
+.tour-package-single {
+  transform: scale(1.2);
+}
+
+.package_description ul {
+  padding-left: 18px;
+}
+
+.package_description li {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* ===== Scoped package section colors + responsive tweaks ===== */
+/* Only affect package list inside the left pane of the popup */
+.left-container .package_details,
+.left-container .package_description,
+.left-container .package_details .title,
+.left-container .package_details label,
+.left-container .package_details .desc-line {
+  color: #6D6D6D;
+}
+
+.left-container .package_price .price {
+  color: #FF0A0A;
+}
+
+/* Keep hidden inputs hidden */
+.left-container .package_description input[type="hidden"] {
+  display: none;
+}
+
+/* Responsive adjustments scoped to left-container */
+@media (max-width: 768px) {
+  .left-container .package_details {
+    padding: 12px;
+  }
+
+  .left-container .package_details label {
+    font-size: 15px;
+  }
+
+  .left-container .package_price .price {
+    font-size: 18px;
+  }
+
+  .left-container .package_description li,
+  .left-container .package_description .desc-line {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .left-container .package_details {
+    padding: 10px;
+  }
+
+  .left-container .package_details label {
+    font-size: 14px;
+  }
+
+  .left-container .package_price .price {
+    font-size: 16px;
+  }
+
+  .left-container .package_description li,
+  .left-container .package_description .desc-line {
+    font-size: 12px;
+  }
+}
+
+/* ===============================
+   FIX FOR SMALL SCREENS
+================================= */
+@media (max-width: 480px) {
+  .popup-container {
+    border-radius: 8px;
+    padding-bottom: 20px;
+  }
+
+  .left-container,
+  .right-container {
+    padding: 20px;
+  }
+
+  .popup-close {
+    font-size: 24px;
+    top: 10px;
+    right: 12px;
+  }
+}

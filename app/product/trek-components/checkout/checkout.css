@@ -1,0 +1,203 @@
+
+
+/* Navbar */
+.navbar {
+  background: #1B2A43;
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4rem;
+  z-index: 1000;
+  transition: all 0.9s ease;
+}
+.right-container,.left-container{
+  width: 100%;
+}
+.navbar.scrolled {
+  position: fixed;
+  background-color: #1B2A43 !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Checkout Form */
+.checkout-form {
+  margin-top: 5%;
+}
+
+.main-container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1024px;
+  margin: auto;
+  flex: 1;
+  padding: 1rem; 
+}
+
+.left-container {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.left-container h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #1B2A43;
+}
+
+/* Card */
+.card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  flex: 1;
+  height: fit-content;
+  padding: 1rem; 
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Headers */
+.main-container h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  padding: 0.75rem 1rem;
+  margin: 0;
+  border-left: 3px solid #dc3545;
+  background-color: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  border-radius: 4px 4px 0 0;
+}
+
+/* Form Fields */
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Payment Section */
+.payment-options {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.payment-options input[type="radio"] {
+  accent-color: red;
+}
+
+.payment-info {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.payment-info a {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+button.place-order {
+  background-color: #e11d48;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: 100%;
+}
+
+button.place-order:hover {
+  background-color: #be123c;
+}
+
+/* Order Summary */
+.order-summary {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.order-summary th,
+.order-summary td {
+  border: 1px solid #ddd;
+  padding: 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.order-summary td strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+/* Coupon */
+.coupon {
+  background-color: #0f172a;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.coupon a {
+  color: #38bdf8;
+  text-decoration: underline;
+}
+
+/* Summary Total */
+.summary-total {
+  font-weight: bold;
+  text-align: right;
+  margin-top: 1rem;
+}
+
+.summary-total p {
+  margin: 0.3rem 0;
+}
+
+.summary-total p span {
+  float: right;
+  color: red;
+}
+.booking-summary{
+  margin-top: 2rem;
+}
+/* Responsive */
+@media (max-width: 1024px) {
+  .main-container {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+}
+.error-msg {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+input.error {
+  border: 1px solid red !important;
+}

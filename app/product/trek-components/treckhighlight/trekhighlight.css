@@ -1,0 +1,116 @@
+/* ===== Base Wrapper ===== */
+
+
+.trekhighlight-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 100%;
+    margin: auto;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.trekhighlight-item {
+     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 100%;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+/* ===== Title ===== */
+.trekhighlight-title {
+   color: #fff;
+    letter-spacing: 5px;
+    background-color: #000;
+    margin: 7% 0px 2% 0px;
+    padding: 5px 20px;
+    font-family: Poppins, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    display: inline-block;
+}
+
+/* ===== Highlight Details ===== */
+.highlight-details {
+    font-size: 16px;
+    color: #5e5e5e;
+    font-family: 'Poppins', sans-serif;
+    list-style-type: "- ";
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+    line-height: 28px;
+}
+
+.highlight-details li {
+    margin-bottom: 0.8rem;
+}
+
+/* ===== Product Image ===== */
+.image_wrapper img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    padding: 0;
+    display: block;
+}
+
+/* ===== Image Wrapper ===== */
+.image_wrapper {
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+}
+
+/* ===== Media Queries ===== */
+@media (max-width: 1024px) {
+    .trekhighlight-container {
+        flex-direction: column;
+        align-items: center;
+        max-width: 786px;
+    }
+}
+
+@media (max-width: 768px) {
+    .trekhighlight-container {
+        flex-direction: column;
+        max-width: 100%;
+        margin: 0 30px;
+        padding: 1rem;
+    }
+
+    .trekhighlight-item {
+        flex-direction: column;
+        align-items: center;
+        gap: 2rem;
+        display: flex;
+    }
+
+    .highlight-details {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .highlight-details{
+        text-align: left;
+    }
+    .image_wrapper {
+        max-width: 90%;
+        margin: auto ;
+    }
+
+    .image_wrapper img {
+        max-width: 100%;
+        height: auto;
+    }
+}

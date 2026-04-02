@@ -1,0 +1,131 @@
+.book-us-main-wrapper{
+    max-width: 1024px;
+    margin: auto;
+    padding-bottom: 70px;
+}
+.book-us-header h4{
+    font-size: 40px;
+    text-align: center;
+}
+.book-us-header .book-us-header-span {
+    color: #DC143C;
+}
+.book-us-content{
+    display: flex;
+    /* max-width: 768px; */
+    margin: auto;
+    justify-content: space-between;
+    gap: 20px;
+}
+.book-us-card {
+    border: 2px solid #dfdfdf;
+    border-radius: 10px;
+    background: #ffffff;
+    max-width: 919px;
+    padding: 40px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: calc((100% / 3) - 20px);
+}
+.book-us-card-icon-wrapper{
+    margin-top: -75px;
+    margin-right: 0px;
+    margin-bottom: 20px;
+    margin-left: 0px;
+    transform: rotate(-45deg);
+    width: fit-content;
+    height: auto;
+}
+/* Icons */
+.CUSTOMERS-icon{
+    color: #ffffff;
+    background: #f75100;
+    border-color: #f75100;
+    border-radius: 14px;
+    border-width: 3px;
+    padding: 22px;
+}
+.PAYMENT-icon{
+    color: #ffffff;
+    background: #01AD0D;
+    border-color: #01AD0D;
+    border-radius: 14px;
+    border-width: 3px;
+    padding: 22px;
+}
+.AWARD-icon{
+    color: #ffffff;
+    background: #161F2D;
+    border-color: #161F2D;
+    border-radius: 14px;
+    border-width: 3px;
+    padding: 22px;
+}
+.book-us-card-content h6{
+    color: #333333;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin: 0 !important;
+    line-height: 1.6;
+}
+.book-us-card-content p{
+    padding: 0;
+    font-size: 1rem;
+    color: #707070;
+    line-height: 1.4;
+    margin: 0px !important;
+    text-align: center;
+}
+.book-us-card-content button{
+    display: inline-block;
+    border-radius: 0.5rem;
+    background: transparent;
+    position: relative;
+    overflow: hidden;
+    font-size: 1rem;
+    padding: 5px 6px;
+    color: #333333;
+    cursor: pointer;
+    border: 2px solid #e82b44;
+    transition: all 0.3s linear;
+    margin-top: 10px;
+}
+.book-us-card-icon-wrapper  svg{
+    display: block !important;
+    height: 1em !important;
+    width: 1em !important;
+    font-size: 40px;
+    transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+    .book-us-content{
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+        margin: auto;
+    }
+    .book-us-card{
+        width: 100%;
+        
+    }
+   
+}
+
+@media (max-width: 425px) {
+    .book-us-content{
+        flex-direction: column;
+        align-items: center;
+        width: 70%;
+        margin: auto;
+    }
+    .book-us-card{
+        width: 100%;
+        
+    }
+   
+}

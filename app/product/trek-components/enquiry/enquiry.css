@@ -1,0 +1,243 @@
+.enquiry-title {
+    background-color: #000000;
+    color: #ffffff;
+    font-weight: 400;
+    letter-spacing: 5px;
+    padding: 10px 25px;
+    font-size: 1.2rem;
+    font-family: 'Poppins', sans-serif;
+    margin: 10% 0;
+    display: inline-block;
+}
+
+#message {
+    border: solid 1px #E4E6E8;
+    border-radius: 5px;
+    height: 150px;
+}
+
+.enquiry-container {
+    max-width: 1024px;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+
+.enquiry-form {
+    max-width: 700px;
+    background-color: #fff;
+    border-radius: 35px;
+    border: 1px solid red;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.enquiry-form label {
+    color: #000;
+}
+
+.enquiry-form {
+    text-align: left;
+    flex-direction: column;
+    margin: auto;
+    padding: 6%;
+    width: 100%;
+    display: flex;
+}
+
+.enquiry-form input {
+    color: #7b7b7b;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    height: 40px;
+    margin: 0;
+    padding: 0px 15px;
+    font-family: poppins;
+    font-size: 13px;
+}
+
+.enquiry-form b {
+    color: #E82B44;
+}
+
+.enquiry-form {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 38px;
+    margin-bottom: 20px;
+}
+
+.enquiry-form button {
+    margin-top: 10px;
+    background-color: #e82b44;
+    width: 100%;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px;
+    border: none;
+    border: 2px solid #e82b44;
+    cursor: pointer;
+    outline: none;
+}
+
+.enquiry-form button:hover {
+
+    transition: background-color 0.3s ease ;
+    background-color: #fff;
+    color: #e82b44;
+}
+
+.enquiry-row {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.enquiry-col {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.phone-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+}
+
+.country-select {
+  min-width: 90px;
+}
+
+.country-select select {
+  padding: 8px 6px;
+  border-radius: 5px;
+  border: 1px solid #CED4DA;
+  font-size: 1rem;
+  background: #fff;
+  color: #333;
+}
+
+.phone-row input[type="number"] {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* --- Custom styles for react-phone-input-2 country code section --- */
+.enquiry-form .react-tel-input {
+  width: 100%;
+  margin-bottom: 1rem;
+  border-radius: 5px;
+}
+.enquiry-form .react-tel-input .form-control {
+  width: 100%;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid #CED4DA;
+  font-size: 1rem;
+  padding-left: 48px;
+  background: #fff;
+  color: #333;
+  box-shadow: none;
+}
+.enquiry-form .react-tel-input .flag-dropdown {
+  border-radius: 5px 0 0 5px;
+  border: 1px solid #CED4DA;
+  background: #f8f8f8;
+  height: 40px;
+}
+.enquiry-form .react-tel-input .selected-flag {
+  height: 40px;
+  padding-left: 8px;
+}
+.enquiry-form .react-tel-input .country-list {
+  font-size: 1rem;
+  z-index: 10;
+  border-radius: 5px;
+}
+@media (max-width: 768px) {
+  .enquiry-form .react-tel-input .form-control {
+    font-size: 0.95rem;
+    height: 36px;
+  }
+  .enquiry-form .react-tel-input .country-list {
+    font-size: 0.95rem;
+  }
+  .enquiry-form .react-tel-input .flag-dropdown,
+  .enquiry-form .react-tel-input .selected-flag {
+    height: 36px;
+  }
+}
+@media (max-width: 480px) {
+  .enquiry-form .react-tel-input .form-control {
+    font-size: 0.9rem;
+    height: 32px;
+  }
+  .enquiry-form .react-tel-input .flag-dropdown,
+  .enquiry-form .react-tel-input .selected-flag {
+    height: 32px;
+  }
+}
+@media (max-width: 1024px) {
+    .enquiry-form {
+        margin: auto;
+        padding: 6%;
+        width: 90%;
+    }
+.enquiry-container {
+    max-width: 768px;
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+}
+@media (max-width: 768px) {
+    .enquiry-form {
+        margin: auto;
+        padding: 6%;
+        width: 90%;
+    }
+.enquiry-container {
+    max-width: 768px;
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+    .enquiry-row {
+        gap: 10px;
+    }
+
+    .phone-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 585px) {
+    .enquiry-form {
+        padding: 5%;
+        font-size: 0.95rem;
+    }
+
+    .enquiry-form {
+        width: 100%;
+        min-width: 0;
+        margin: auto;
+
+    }
+
+    .enquiry-title {
+        font-size: 1rem;
+        padding: 8px 10px;
+    }
+
+    .enquiry-form input,
+    .enquiry-form textarea {
+        font-size: 12px;
+        height: 36px;
+    }
+}

@@ -1,0 +1,232 @@
+/* === Overlay & Content (keep original structure, but match modal appearance) === */
+.personal-data-form-main-wrapper #personal-data-form-popup-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #00000099; /* match modal-overlay */
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    display: flex; /* make overlay center children like .modal-overlay */
+}
+
+.personal-data-form-main-wrapper #personal-data-form-inner-wrapper {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ffffff;
+    padding: 20px;
+    box-shadow: 0px 6px 24px rgba(0, 0, 0, 0.12);
+    z-index: 10000;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 750px; /* match .modal-content max-width */
+    animation: fadeIn 0.28s ease;
+}
+
+/* === Form container === */
+#personal-data-form-inner-wrapper .personal-data-form {
+    position: relative;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 700px;
+    width: 100%;
+}
+
+/* === Headings & paragraphs === */
+#personal-data-form-inner-wrapper form p {
+    margin-bottom: 12px;
+}
+
+#personal-data-form-inner-wrapper .heading-section h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: 12px;
+}
+
+/* === INPUT — updated to match .modal-form input styles === */
+#personal-data-form-inner-wrapper form input,
+#personal-data-form-inner-wrapper form textarea,
+#personal-data-form-inner-wrapper form select {
+    color: #7b7b7b;
+    background-color: #ffffff;
+    border: 1px solid #ced4da;         
+    border-radius: 8px;                
+    height: 40px;
+    margin: 0;
+    padding: 0 15px;                    
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    box-shadow: none;
+    width: 100%;                       
+    box-sizing: border-box;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+
+#personal-data-form-inner-wrapper form .with-icon {
+    padding-left: 44px;
+}
+
+#personal-data-form-inner-wrapper form textarea {
+    height: 120px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    resize: vertical;
+}
+
+#personal-data-form-inner-wrapper form input[type="number"],
+#personal-data-form-inner-wrapper form input[type="tel"],
+#personal-data-form-inner-wrapper form input[type="email"] {
+    min-width: 0;
+}
+
+/* focus state */
+#personal-data-form-inner-wrapper form input:focus,
+#personal-data-form-inner-wrapper form textarea:focus,
+#personal-data-form-inner-wrapper form select:focus {
+    outline: none;
+    border-color: #e82b44;              
+    box-shadow: 0 0 0 4px rgba(232,43,68,0.06);
+}
+
+#personal-data-form-inner-wrapper form #personal-data-form-submit-btn {
+    margin-top: 10px;
+    background-color: #e82b44;
+    width: 100%;
+    color: #ffffff;
+    border-radius: 8px;
+    padding: 10px 14px;
+    border: 2px solid #e82b44;
+    cursor: pointer;
+    outline: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#personal-data-form-inner-wrapper form #personal-data-form-submit-btn:hover {
+    transition: background-color 0.2s ease, color 0.2s ease;
+    background-color: #ffffff;
+    color: #e82b44;
+}
+
+/* === Message box (if you have #message) === */
+#personal-data-form-inner-wrapper #message {
+    border: 1px solid #E4E6E8;
+    border-radius: 8px;
+    height: 120px;
+    padding: 10px;
+    box-sizing: border-box;
+    font-size: 13px;
+    color: #333;
+}
+
+/* === Close icon and rotate (kept from your CSS) === */
+.modal-close {
+    cursor: pointer;
+    color: #e82b44;
+    font-size: 20px;
+    height: 30px;
+    display: flex;
+    font-weight: bold;
+    justify-content: flex-end;
+}
+
+.rotate {
+    background-color: #ff0000;
+    border-radius: 12px;
+    width: 22px;
+    color: white;
+    height: 22px;
+    transition: transform .5s;
+    display: flex;
+    transform: rotate(0);
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.rotate:hover {
+    background-color: #ffffff;
+    color: #ff0000;
+    border-radius: 15px;
+    width: 20px;
+    height: 20px;
+    transition: transform .5s;
+    display: flex;
+    border: 2px solid #ff0000;
+    transform: rotate(140deg);
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+/* === Animation keyframes (copied from modal) === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* === Responsive tweaks === */
+@media screen and (max-width: 768px) {
+    #personal-data-form-inner-wrapper .heading-section h2 {
+        font-size: 1.05rem;
+        line-height: 1.25;
+    }
+
+    #personal-data-form-inner-wrapper form label {
+        font-size: 0.95rem;
+    }
+
+    .personal-data-form-main-wrapper #personal-data-form-inner-wrapper {
+        width: 90%;
+        padding: 16px;
+        border-radius: 12px;
+    }
+
+    #personal-data-form-inner-wrapper form input,
+    #personal-data-form-inner-wrapper form textarea,
+    #personal-data-form-inner-wrapper form select {
+        height: 38px;
+        font-size: 12px;
+    }
+
+    #personal-data-form-inner-wrapper #message {
+        height: 100px;
+    }
+}
+
+/* Narrow mobile */
+@media screen and (max-width: 480px) {
+    #personal-data-form-inner-wrapper form input,
+    #personal-data-form-inner-wrapper form textarea,
+    #personal-data-form-inner-wrapper form select {
+        font-size: 12px;
+        height: 36px;
+    }
+
+    #personal-data-form-inner-wrapper {
+        padding: 14px;
+        border-radius: 10px;
+    }
+}
+
+/* For personal-data-form modal */
+#personal-data-form-inner-wrapper .react-tel-input .form-control {
+    padding-left: 7% !important;
+}

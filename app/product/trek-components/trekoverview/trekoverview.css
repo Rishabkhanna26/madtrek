@@ -1,0 +1,57 @@
+.trekoverview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    margin: auto;
+
+}
+.trekoverview_description_wrapper{
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+}
+.trek-details {
+    color: #6d6d7b;
+    max-width: 1024px;
+    margin: auto;
+    padding: 1rem 0;
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 2rem;
+    text-align: left;
+}
+
+.trekoverview-title {
+    background-color: #000000;
+    color: #ffffff;
+    font-weight: 400;
+    letter-spacing: 5px;
+    padding: 5px 20px;
+    margin: 6% 0px;
+    font-size: 1.2rem;
+    display: inline;
+
+}
+
+
+
+@media (max-width: 1024px) {
+    .trekoverview-container {
+        max-width: 786px;
+        margin: auto;
+    }
+
+
+}
+
+@media (max-width: 768px) {
+    .trekoverview-container {
+        flex-direction: column;
+        align-items: center;
+        max-width: 100%;
+        margin: auto 30px;
+    }
+
+
+}

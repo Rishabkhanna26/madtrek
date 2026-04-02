@@ -1,0 +1,50 @@
+.partner-main-wrapper {
+    max-width: 1024px;
+    margin: auto;
+}
+
+.partner-header {
+    font-size: 40px;
+    text-align: center;
+}
+
+.partner-header-span {
+    color: #DC143C;
+}
+
+.partner-card {
+  padding: 0 20%; 
+  box-sizing: border-box;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .partner-main-wrapper {
+        max-width: 768px;
+        margin: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .partner-main-wrapper {
+        max-width: 80%;
+        margin: auto;
+    }
+    .slick-slider {
+        display: flex;
+        max-width: 90%;
+        margin: auto;
+    }
+    .prt-arrow svg {
+        margin-top: 60%;
+    }
+}
+
+@media (max-width: 480px) {
+   .partner-card {
+  padding: 0 5px; 
+  box-sizing: border-box;
+}
+}

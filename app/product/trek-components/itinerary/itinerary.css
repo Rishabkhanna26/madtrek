@@ -1,0 +1,112 @@
+/* ===== Base Wrapper ===== */
+.itinerary-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    margin: auto;
+    padding: 0 1rem;
+    box-sizing: border-box;
+}
+
+.itinerary_wrapper {
+    width: 100%;
+    max-width: 900px;
+}
+
+/* ===== Title ===== */
+.itinerary-title {
+    background-color: #000;
+    color: #fff;
+    font-weight: 400;
+    letter-spacing: 5px;
+    padding: 8px 25px;
+    font-size: 22px;
+    font-family: 'Poppins', sans-serif;
+    display: inline-block;
+    margin-bottom: 2rem;
+}
+
+/* ===== Date ===== */
+.date {
+    padding: 2rem 0 1rem 0;
+    font-size: 22px;
+    font-weight: 300;
+    width: 100%;
+    border-bottom: 1px solid #d1d4ce;
+    margin: auto;
+    text-align: left;
+}
+
+/* ===== Details ===== */
+.day-details {
+    padding: 1rem 0 2rem 0;
+    font-size: 16px;
+    font-weight: 300;
+    color: #6D6D7B;
+    line-height: 1.9rem;
+    width: 100%;
+    text-align: left;
+    margin: auto;
+}
+
+/* ============================= */
+/* ======== RESPONSIVE ========= */
+/* ============================= */
+
+/* Large Tablets */
+@media (max-width: 1024px) {
+    .itinerary-title {
+        font-size: 20px;
+    }
+
+    .date {
+        font-size: 20px;
+        padding: 1.5rem 0 1rem 0;
+    }
+}
+
+/* Tablets & Mid Devices */
+@media (max-width: 768px) {
+    .itinerary_wrapper {
+        max-width: 600px;
+    }
+
+    .date {
+        max-width: 100%;
+        padding: 1.2rem 0 0.8rem 0;
+        font-size: 18px;
+    }
+
+    .day-details {
+        max-width: 100%;
+        font-size: 15px;
+        padding: 1rem 0 1.5rem 0;
+        line-height: 1.7rem;
+    }
+
+    .itinerary-title {
+        margin: auto;
+        font-size: 18px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 446px) {
+    .itinerary-title {
+        font-size: 1.2rem;
+        padding: 6px 18px;
+        letter-spacing: 4px;
+    }
+
+    .date {
+        font-size: 17px;
+        padding: 1rem 0;
+    }
+
+    .day-details {
+        font-size: 14px;
+        line-height: 1.6rem;
+    }
+}

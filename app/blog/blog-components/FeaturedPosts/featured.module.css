@@ -1,0 +1,60 @@
+.featured-posts {
+    margin: 40px auto;
+}
+
+.featured-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.featured-item {
+    display: flex;
+    gap: 15px;
+    background: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.featured-item img {
+    width: 200px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.featured-content {
+    padding: 10px;
+}
+
+.featured-content h3 {
+    color: #d40000;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.featured-content p {
+    font-size: 14px;
+    color: #333;
+}
+
+.read-btn {
+    display: inline-block;
+    background: white;
+    color: #E82B44;
+    padding: 6px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .featured-item {
+        flex-direction: column;
+    }
+
+    .featured-item img {
+        width: 100%;
+        height: 200px;
+    }
+}

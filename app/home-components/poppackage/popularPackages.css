@@ -1,0 +1,305 @@
+/* WRAPPER & TITLE */
+.slick-track{
+    margin: 3% 0px;
+}
+.partners-inner-wrapper .slick-list{
+    max-width: 768px;
+    margin: auto;
+}
+.slider-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+}
+
+.slider-title {
+    font-size: 42px;
+    font-weight: bold;
+    margin:8% 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.slider-title .highlight {
+    color: crimson;
+}
+
+/* CARD & IMAGE */
+
+
+.trek-img-wrapper {
+    border-radius: 12px;
+    width: 230px;
+    /* height: 410px; */
+    margin-bottom: 12px;
+    display: block;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .card-img {
+    transform: scale(1.1);
+}
+.popular-package-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+/* TEXT INSIDE CARD */
+.card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0px;
+    line-height: 24px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin: 0px;
+}
+
+/* RATING */
+.rating {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 6px;
+}
+
+.stars {
+    color: #facc15;
+    font-size: 16px;
+}
+
+.rating-box {
+    background: #facc15;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* PRICE SECTION */
+
+
+.price .old {
+    text-decoration: line-through;
+    color: gray;
+    text-decoration-color: #F395A1;
+    margin-right: 5px;
+    text-decoration-thickness: 1.5px;
+}
+
+.price .new {
+    color: black;
+    font-weight: bold;
+}
+
+/* SLICK DOTS */
+.slick-dots li button {
+    background: #928e8e;
+    font-size: 0;
+    width: 10px;
+    height: 10px;
+    margin-right: 0.5rem;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.5s;
+
+}
+
+ul.slick-dots li.slick-active button {
+    background-color: #e82b44;
+    width: 20px;
+}
+
+.slick-dots li button:before {
+    display: none;
+}
+
+/* CUSTOM ARROWS */
+.custom-arrow {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+    cursor: pointer;
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    color: #e82b44;
+    font-size: 18px;
+    transition: background 0.3s ease;
+}
+
+.custom-arrow:hover {
+    background: #f5f5f5;
+}
+
+.prev-arrow {
+    left: -20px;
+}
+
+.next-arrow {
+    right: 4px;
+}
+
+/* RESPONSIVE  */
+
+@media (max-width: 1024px) {
+    .slider-title {
+        font-size: 28px;
+    }
+
+    .card-img {
+        height: 410px;
+    }
+
+    .trek-img-wrapper {
+        border-radius: 12px;
+        width: 275px;
+        /* height: 410px; */
+        margin-bottom: 12px;
+        display: block;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .custom-arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+        top: 35%;
+    }
+
+    .next-arrow {
+        right: 0px;
+    }
+
+    .prev-arrow {
+        left: 5px;
+    }
+}
+
+@media (max-width: 910px) {
+
+    .trek-img-wrapper {
+        border-radius: 12px;
+        width: 90%;
+        height: 265px;
+        margin-bottom: 12px;
+        display: block;
+        position: relative;
+        overflow: hidden;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .slider-title {
+        font-size: 24px;
+        flex-direction: row;
+        text-align: center;
+    }
+
+    .slick-slider {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    .card-img {
+        height: 300px;
+    }
+
+    .trek-img-wrapper {
+        border-radius: 12px;
+        width: 90%;
+        height: 265px;
+        margin-bottom: 12px;
+        display: block;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .custom-arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+        top: 30%;
+    }
+
+    .next-arrow {
+        right: -15px;
+    }
+
+    .prev-arrow {
+        left: -15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .slider-title {
+        font-size: 20px;
+    }
+
+    .trek-img-wrapper {
+        border-radius: 12px;
+        width: 90%;
+        height: 170px;
+        margin-bottom: 12px;
+        display: block;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .card-img {
+        height: 180px;
+    }
+
+    .custom-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 14px;
+        top: 30%;
+    }
+
+    .trek-card h3,
+    .trek-card p {
+        font-size: 14px;
+    }
+
+    .price .new {
+        font-size: 14px;
+    }
+
+    .price .old {
+        font-size: 12px;
+    }
+}

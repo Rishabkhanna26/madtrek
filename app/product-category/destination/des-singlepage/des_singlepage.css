@@ -1,0 +1,144 @@
+.destination-wrapper{
+    background-color: #F2F2F2;
+    padding: 50px 0;
+}
+.destination-list {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: start;
+    gap: 24px;
+}
+
+.destination-card {
+    /* width: 230px; */
+    width: 23%;
+    font-family: Poppins, sans-serif;
+    text-align: center;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+.single-destination-info-wrapper{
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+    text-align: left;
+    gap: 5px;
+}
+.single-destination-days{
+    color: #555;
+    margin: 0;
+    font-size: 14px;
+}
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.trek-img-wrapper {
+    border-radius: 12px 12px 0 0;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.destination-card:hover .card-img {
+    transform: scale(1.1);
+}
+
+.destination-card h2 {
+    font-size: 16px;
+    font-weight: bold;
+    /* margin: 12px 0 8px 0; */
+    margin: 0;
+}
+
+.price {
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    gap: 6px;
+    margin-bottom: 12px;
+}
+
+.price .old {
+    text-decoration: line-through;
+    color: gray;
+    text-decoration-color: #F395A1;
+    font-size: 14px;
+}
+
+.price .new {
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.read-more-btn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background: #c2122e;
+}
+
+
+@media (max-width: 1024px) {
+    .destination-wrapper {
+        padding: 50px 20px;
+    }
+    .destination-list {
+        justify-content: center;
+    }
+    .destination-card {
+        width: 45%;
+    }
+}
+@media (max-width: 768px) {
+    .destination-card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 480px) {
+    .destination-card {
+        width: 90%;
+    }
+
+    .trek-img-wrapper {
+        height: 170px;
+    }
+
+    .card-img {
+        height: 100%;
+    }
+
+    .destination-card h2 {
+        font-size: 14px;
+    }
+
+    .price .old {
+        font-size: 12px;
+    }
+
+    .price .new {
+        font-size: 13px;
+    }
+}

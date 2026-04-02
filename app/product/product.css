@@ -1,0 +1,333 @@
+/* ========== Base Navbar ========== */
+.navbar {
+    background: #1B2A43;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4rem;
+    z-index: 1000;
+    transition: all 0.8s ease;
+}
+
+/* Fixed Navbar on Scroll */
+.navbar.scrolled {
+    position: fixed;
+    background-color: #1B2A43 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ========== Layout Fix ========== */
+body {
+    overflow-x: hidden;
+}
+
+/* ========== Containers ========== */
+.container,
+.products-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1024px;
+    margin: auto;
+}
+
+/* ========== Banner Wrapper ========== */
+.banner_wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 420px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    color: #fff;
+    background: center / cover no-repeat;
+}
+
+/* ========== Banner Content ========== */
+.banner_content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10%;
+    width: 100%;
+}
+
+.banner_content > .banner_price {
+    flex: 1;
+}
+
+.banner_content > .title_wrapper {
+    flex: 3;
+}
+
+.banner_content > .benifits_wrapper {
+    flex: 1;
+}
+
+.banner_content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* ========== Price Section ========== */
+.banner_price {
+    letter-spacing: 3px;
+    color: #000;
+    font-size: 1.2rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+}
+
+.banner_price .price,
+.banner_price .days {
+    cursor: pointer;
+    display: flex;
+    background: #ffa600;
+    padding: 1rem;
+    transition: background 0.3s;
+    font-size: 2rem;
+    flex-direction: row;
+}
+
+.banner_price .price:hover,
+.banner_price .days:hover {
+    background: #fcb635;
+}
+
+/* ========== Title Section ========== */
+.title_wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 2rem 0;
+    gap: 20px;
+}
+
+.banner_title {
+    color: #000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: #ffffff75;
+    max-width: 1024px;
+    margin-top: 2rem;
+    text-align: left;
+    padding: 1rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.outer-title {
+    display: none;
+}
+
+/* ========== Benefits Section ========== */
+.benifits_wrapper {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-right: 2rem;
+}
+
+.benifits_wrapper ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 0;
+    margin: 0;
+}
+
+.benifits_wrapper li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: xx-large;
+    gap: 1rem;
+}
+
+.benifits_wrapper img {
+    width: 50px;
+    height: 50px;
+}
+
+/* ========== Enquiry Button ========== */
+.enq-button {
+    background-color: #e82b44;
+    color: #ffffff;
+    font-weight: 500;
+    padding: 8px 25px;
+    margin-top: 5%;
+    font-size: 19px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid #e82b44;
+    transition: all 1s;
+}
+
+.enq-button:hover {
+    background-color: white;
+    color: #e82b44;
+}
+
+.enquiry-button {
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    padding: 1rem 1.5rem;
+    color: #000;
+    font-weight: 600;
+    background-color: #ffffff75;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.outer-enquiry {
+    background-color: #8cd3f0;
+    margin: 0 30px;
+    font-size: 14px;
+    padding: 7px 10px;
+    max-width: 20%;
+    border: none;
+    border-radius: 5px;
+    color: black;
+}
+
+/* ========== Madtrek ========== */
+.madtrek_book_now {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+        url(/images/single-page/trek_book_now_bg.jpg) center/cover no-repeat;
+    height: 16rem;
+    display: flex;
+    position: relative;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    color: #fff;
+}
+
+.madtrek_text {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 900;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+
+.madtrek_book_now button {
+    padding: 0.6rem 1.5rem;
+    border-radius: 5px;
+    color: #000000;
+    border: 1px solid white;
+    background: #ffffff;
+    font-size: 16px;
+}
+
+.madtrek_book_now button:hover {
+    border: 1px solid white;
+    color: #ffffff;
+    font-weight: 600;
+    transition: 0.5s ease;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* ========== BookNow ========== */
+#tour_booking_btn_wrapper {
+    position: fixed;
+    bottom: 0;
+    right: 33px;
+    z-index: 99;
+}
+
+#tour_booking_btn_wrapper_button {
+    margin: 30px 50px 30px 10px;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 25px;
+    display: inline-flex;
+    letter-spacing: 4px;
+    font-size: 19px;
+}
+
+/* ========== Media Queries ========== */
+@media (max-width: 1024px) {
+    .banner_wrapper {
+        height: auto;
+        padding: 3rem 0;
+        flex-direction: column;
+    }
+
+    .banner_content {
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+    }
+
+    .banner_title,
+    .enquiry-button {
+        display: none;
+    }
+
+    .outer-title {
+        display: flex;
+        flex-direction: column;
+        color: #000;
+        letter-spacing: 2px;
+        max-width: 768px;
+        padding: 2rem;
+        font-size: 2rem;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 768px) {
+    .benifits_wrapper {
+        font-size: 1.2rem;
+        align-items: center;
+        margin-right: 0;
+    }
+
+    .benifits_wrapper img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .benifits_wrapper li {
+        font-size: x-large;
+    }
+
+    .outer-title {
+        padding: 2rem;
+        font-size: 1.6rem;
+    }
+
+    .container,
+    .products-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #tour_booking_btn_wrapper {
+        right: 0;
+    }
+
+    #tour_booking_btn_wrapper_button {
+        margin: 0;
+    }
+}

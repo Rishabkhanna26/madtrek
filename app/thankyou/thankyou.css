@@ -1,0 +1,56 @@
+/* ========== Base Navbar ========== */
+.navbar {
+    background: #1B2A43;
+    position: relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4rem;
+    z-index: 1000;
+    transition: all 0.8s ease;
+}
+.thankyou-bg {
+  background: #fff;
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+.thankyou-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.thankyou-success {
+  background: #fff;
+  border: 1px solid #f8d7da;
+  color: #14d91e;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.thankyou-order-summary {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.thankyou-table {
+  width: 100%;
+  font-size: 1rem;
+}
+
+.thankyou-total {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.thankyou-cash-info {
+  margin-bottom: 1.5rem;
+  color: #888;
+}
+
+/* Add more classes for order details, billing address, and footer as needed */
